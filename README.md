@@ -5,6 +5,7 @@
 - SIMD
 - Branchless programming, branch prediction
 - Parallel programming (threads, locks, mutexes, etc)
+- Atomics
 - Lock-free programming
 - GPU stuff (shaders, compute shaders, etc)
 
